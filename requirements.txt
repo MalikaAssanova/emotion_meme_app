@@ -1,0 +1,18 @@
+# Core
+opencv-python>=4.8.0
+Pillow>=10.0.0
+requests>=2.31.0
+
+# Emotion detection (install at least one)
+deepface>=0.0.79          # recommended — most accurate
+# fer>=22.5.0             # lighter alternative (uncomment if deepface fails)
+
+# Optional: TTS voice messages
+# pyttsx3>=2.90
+
+# Optional: emotion frequency graph
+# matplotlib>=3.7.0
+
+# Deep learning backend for DeepFace (pick one)
+# tensorflow>=2.13.0      # full — may be large download
+# tf-keras>=2.13.0        # Keras standalone (for newer TF)
